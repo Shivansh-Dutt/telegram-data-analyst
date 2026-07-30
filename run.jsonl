@@ -1,0 +1,8 @@
+{"type": "incoming", "chat_id": 6699147575, "text": "Hi", "timestamp": 1785411518.789381}
+{"type": "incoming", "chat_id": 6699147575, "text": "Hi", "timestamp": 1785411557.294375}
+{"type": "incoming", "chat_id": 6699147575, "text": "Hi", "timestamp": 1785412887.3386664}
+{"type": "outgoing", "chat_id": 6699147575, "text": "{\"error\": \"no_data_question\", \"message\": \"I did not receive a data-analysis question. Please provide the question and the exact JSON schema you want returned.\", \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785412896.4582946}
+{"type": "incoming", "chat_id": 6699147575, "text": "What is 15% of 200?", "timestamp": 1785413002.0223994}
+{"type": "outgoing", "chat_id": 6699147575, "text": "{\"result\": 30, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785413011.9546158}
+{"type": "incoming", "chat_id": 6699147575, "text": "How are. You?", "timestamp": 1785431975.026268}
+{"type": "outgoing", "chat_id": 6699147575, "text": "{\"message\": \"I\\u2019m fine, thanks! How can I help you today?\", \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785431985.9106104}
